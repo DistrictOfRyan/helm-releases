@@ -1,5 +1,5 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "url": "https://github.com/DistrictOfRyan/helm-releases/releases/latest",
-  "notes": "Safety update - please update from 1.0.25. A security review found six ways a destructive command could be reworded so HELM's safety policy did not recognize it as a delete: rm flags written separately (rm -r -f), Remove-Item abbreviations and its ri alias, rd/rmdir/del/erase with /s /q, find -delete, and a base64-encoded command piped into a shell or Invoke-Expression. HELM now holds all of them for you instead of approving them. In testing it caught 10 of 16 reworded deletes before this release and catches 16 of 16 now. Approvals, Keep-Going and phone control work exactly as before."
+  "notes": "New: HELM Pro Monthly. You can now unlock Pro with a $9 a month subscription key, as well as with a lifetime key. HELM re-checks a monthly key with Gumroad every few days and keeps it working for up to 14 days without an internet connection, so a dropped connection never locks out a paying subscriber. Pro locks again if the subscription ends, a renewal payment fails, or the purchase is refunded. Lifetime keys work exactly as before, and approvals, Keep-Going and phone control are unchanged."
 }
